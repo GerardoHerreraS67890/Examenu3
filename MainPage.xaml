@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Examen.MainPage"
+             BackgroundColor="#1E1035">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,20"
+            Spacing="25">
+
+            <Label
+                Text="Mi primera app"
+                Style="{StaticResource Headline}"
+                TextColor="#FFFFFF"
+                SemanticProperties.HeadingLevel="Level1" />
+
+            <Label Text="Nombre :" TextColor="#E9D5FF" />
+
+            <Entry x:Name="ENombre"
+                   Placeholder="Escribe tu nombre"
+                   BackgroundColor="#FFFFFF"
+                   TextColor="#000000"
+                   FontSize="16" />
+
+            <Button Text="Saludar"
+                    BackgroundColor="#7C3AED"
+                    TextColor="#FFFFFF"
+                    FontAttributes="Bold"
+                    Clicked="BSaludarClicked" />
+
+            <Button Text="Limpiar"
+                    BackgroundColor="#4C1D95"
+                    TextColor="#FFFFFF"
+                    Clicked="OnLimpiarClicked" />
+
+            <Label x:Name="LRSaludo"
+                   Text="Aquí aparecerá el saludo"
+                   FontSize="18"
+                   FontAttributes="Bold"
+                   TextColor="#F3E8FF" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
